@@ -33,6 +33,12 @@ An optional function which posts empty observations to keep cameras visible on t
 post_obs.py:
 Is a supporting function which handles posting observations for the post_camera.py, post_monthly.py, and post_cougar_log.py functions. 
 
+unpack_info.py:
+This function supports unpacking values from a config file to a dataclass. Used in both sageranger and cougarvision.
+
+sensor_class.py:
+This is a dataclass containing values from the config file found in the config folder.
+
 For more information about the earthranger api visit  <your_instance>.pamdas.org/api/v1.0/docs/interactive/
 
 # Testing

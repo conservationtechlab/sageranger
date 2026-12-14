@@ -29,7 +29,7 @@ Usage:
 
 """
 
-from datetime import datetime, UTC
+from datetime import datetime
 import requests
 import pandas as pd
 from sageranger.unpack_info import get_config_info
